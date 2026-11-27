@@ -1,0 +1,33 @@
+classDiagram
+    class Shape {
+        <<abstract>>
+        +x1
+        +y1
+        +x2
+        +y2
+        +Shape(x1, y1, x2, y2)
+        +draw(ctx)
+        +drawPreview(ctx, x, y)
+    }
+
+    class Point {
+        +Point(x, y)
+        +draw(ctx)
+    }
+
+    class Line {
+        +draw(ctx)
+    }
+
+    class Rectangle {
+        +draw(ctx)
+    }
+
+    class Ellipse {
+        +draw(ctx)
+    }
+
+    Shape <|-- Point
+    Shape <|-- Line
+    Shape <|-- Rectangle
+    Shape <|-- Ellipse

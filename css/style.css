@@ -1,0 +1,115 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #e9eef5;
+    color: #333;
+}
+
+.header {
+    padding: 20px;
+    text-align: center;
+    background: #315b91;
+    color: white;
+}
+
+.header h1 {
+    margin: 0 0 8px;
+}
+
+.header p {
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-start;
+    gap: 5px;
+    padding: 10px 25px;
+    background: #d5deea;
+    border-bottom: 1px solid #b5c3d3;
+}
+
+.menu-item {
+    position: relative;
+}
+
+.menu-item > button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    background: #315b91;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.menu-item > button:hover {
+    background: #24446e;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.dropdown button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    text-align: left;
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dropdown button:hover {
+    background: #e9eef5;
+}
+
+.dropdown p {
+    padding: 0 12px;
+    font-size: 14px;
+}
+
+.workspace {
+    width: 95%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#currentShape {
+    color: #315b91;
+}
+
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #315b91;
+    background: white;
+    cursor: crosshair;
+}

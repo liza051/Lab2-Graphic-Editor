@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab2 — Графічний редактор</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Графічний редактор об'єктів</h1>
+        <p>Лабораторна робота №2</p>
+    </header>
+
+    <nav class="menu">
+
+        <!-- Меню Файл -->
+        <div class="menu-item">
+            <button id="fileMenuButton">Файл</button>
+
+            <div class="dropdown" id="fileMenu">
+                <button id="clearButton">Очистити</button>
+                <button id="saveButton">Зберегти зображення</button>
+            </div>
+        </div>
+
+        <!-- Меню Об'єкти -->
+        <div class="menu-item">
+            <button id="objectsMenuButton">Об'єкти</button>
+
+            <div class="dropdown" id="objectsMenu">
+                <button data-shape="Point">✓ Крапка</button>
+                <button data-shape="Line">Лінія</button>
+                <button data-shape="Rectangle">Прямокутник</button>
+                <button data-shape="Ellipse">Еліпс</button>
+            </div>
+        </div>
+
+        <!-- Меню Довідка -->
+        <div class="menu-item">
+            <button id="helpMenuButton">Довідка</button>
+
+            <div class="dropdown" id="helpMenu">
+                <p>Графічний редактор об'єктів.</p>
+                <p>Лабораторна робота №2.</p>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- Робоча область -->
+    <main class="workspace">
+
+        <canvas id="drawingCanvas" width="900" height="500"></canvas>
+
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
